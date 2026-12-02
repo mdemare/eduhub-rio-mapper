@@ -1,0 +1,126 @@
+{
+  "name": "Eduhub RIO mapper",
+  "children": [
+    {
+      "name": "Mapper design and data mapping",
+      "children": [
+        {
+          "name": "Mapper purpose, gateway and project resources",
+          "questions": [
+            "Q6-oe",
+            "Q4-oe",
+            "Q3-oe",
+            "Q43-oe",
+            "Q41-oe",
+            "Q42-oe"
+          ]
+        },
+        {
+          "name": "OOAPI versions and RIO mapping terminology",
+          "questions": [
+            "Q1-oe",
+            "Q8-oe",
+            "Q5-oe",
+            "Q11-oe"
+          ]
+        },
+        {
+          "name": "Education specifications, offerings and RIO identifiers",
+          "questions": [
+            "Q9-oe",
+            "Q49-oe",
+            "Q13-oe",
+            "Q10-oe",
+            "Q12-oe",
+            "Q14-oe"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Service integration and job processing",
+      "children": [
+        {
+          "name": "RIO services, institutional identity and SOAP authentication",
+          "questions": [
+            "Q2-oe",
+            "Q15-oe",
+            "Q18-oe",
+            "Q16-oe",
+            "Q17-oe"
+          ]
+        },
+        {
+          "name": "Mapper HTTP endpoints, client access and API documentation",
+          "questions": [
+            "Q21-oe",
+            "Q19-oe",
+            "Q20-oe",
+            "Q44-oe"
+          ]
+        },
+        {
+          "name": "Mapper commands and sequencing updates",
+          "questions": [
+            "Q34-oe",
+            "Q22-oe",
+            "Q24-oe",
+            "Q23-oe",
+            "Q25-oe",
+            "Q46-oe"
+          ]
+        },
+        {
+          "name": "Worker queues, institutional concurrency and Redis storage",
+          "questions": [
+            "Q26-oe",
+            "Q27-oe",
+            "Q28-oe",
+            "Q50-oe"
+          ]
+        },
+        {
+          "name": "Job status, callbacks and failure recovery",
+          "questions": [
+            "Q29-oe",
+            "Q45-oe",
+            "Q30-oe",
+            "Q31-oe"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Development and operations",
+      "children": [
+        {
+          "name": "Versioned source trees, shared code and dependencies",
+          "questions": [
+            "Q7-oe",
+            "Q48-oe",
+            "Q40-oe",
+            "Q51-oe"
+          ]
+        },
+        {
+          "name": "Schema validation and automated tests",
+          "questions": [
+            "Q32-oe",
+            "Q33-oe",
+            "Q47-oe",
+            "Q39-oe"
+          ]
+        },
+        {
+          "name": "Deployment, configuration and monitoring",
+          "questions": [
+            "Q38-oe",
+            "Q35-oe",
+            "Q36-oe",
+            "Q37-oe"
+          ]
+        }
+      ]
+    }
+  ]
+}
